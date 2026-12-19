@@ -1,1 +1,1 @@
-export * as complie from './compiler/index.js';
+export * as complie from './compile';

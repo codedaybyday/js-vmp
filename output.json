@@ -1,0 +1,311 @@
+{
+  "type": "File",
+  "start": 0,
+  "end": 58,
+  "loc": {
+    "start": {
+      "line": 1,
+      "column": 0,
+      "index": 0
+    },
+    "end": {
+      "line": 7,
+      "column": 0,
+      "index": 58
+    }
+  },
+  "errors": [],
+  "program": {
+    "type": "Program",
+    "start": 0,
+    "end": 58,
+    "loc": {
+      "start": {
+        "line": 1,
+        "column": 0,
+        "index": 0
+      },
+      "end": {
+        "line": 7,
+        "column": 0,
+        "index": 58
+      }
+    },
+    "sourceType": "script",
+    "interpreter": null,
+    "body": [
+      {
+        "type": "FunctionDeclaration",
+        "start": 3,
+        "end": 43,
+        "loc": {
+          "start": {
+            "line": 2,
+            "column": 2,
+            "index": 3
+          },
+          "end": {
+            "line": 4,
+            "column": 3,
+            "index": 43
+          }
+        },
+        "id": {
+          "type": "Identifier",
+          "start": 12,
+          "end": 15,
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 11,
+              "index": 12
+            },
+            "end": {
+              "line": 2,
+              "column": 14,
+              "index": 15
+            },
+            "identifierName": "add"
+          },
+          "name": "add"
+        },
+        "generator": false,
+        "async": false,
+        "params": [
+          {
+            "type": "Identifier",
+            "start": 16,
+            "end": 17,
+            "loc": {
+              "start": {
+                "line": 2,
+                "column": 15,
+                "index": 16
+              },
+              "end": {
+                "line": 2,
+                "column": 16,
+                "index": 17
+              },
+              "identifierName": "a"
+            },
+            "name": "a"
+          },
+          {
+            "type": "Identifier",
+            "start": 19,
+            "end": 20,
+            "loc": {
+              "start": {
+                "line": 2,
+                "column": 18,
+                "index": 19
+              },
+              "end": {
+                "line": 2,
+                "column": 19,
+                "index": 20
+              },
+              "identifierName": "b"
+            },
+            "name": "b"
+          }
+        ],
+        "body": {
+          "type": "BlockStatement",
+          "start": 22,
+          "end": 43,
+          "loc": {
+            "start": {
+              "line": 2,
+              "column": 21,
+              "index": 22
+            },
+            "end": {
+              "line": 4,
+              "column": 3,
+              "index": 43
+            }
+          },
+          "body": [
+            {
+              "type": "ReturnStatement",
+              "start": 28,
+              "end": 39,
+              "loc": {
+                "start": {
+                  "line": 3,
+                  "column": 4,
+                  "index": 28
+                },
+                "end": {
+                  "line": 3,
+                  "column": 15,
+                  "index": 39
+                }
+              },
+              "argument": {
+                "type": "BinaryExpression",
+                "start": 35,
+                "end": 38,
+                "loc": {
+                  "start": {
+                    "line": 3,
+                    "column": 11,
+                    "index": 35
+                  },
+                  "end": {
+                    "line": 3,
+                    "column": 14,
+                    "index": 38
+                  }
+                },
+                "left": {
+                  "type": "Identifier",
+                  "start": 35,
+                  "end": 36,
+                  "loc": {
+                    "start": {
+                      "line": 3,
+                      "column": 11,
+                      "index": 35
+                    },
+                    "end": {
+                      "line": 3,
+                      "column": 12,
+                      "index": 36
+                    },
+                    "identifierName": "a"
+                  },
+                  "name": "a"
+                },
+                "operator": "+",
+                "right": {
+                  "type": "Identifier",
+                  "start": 37,
+                  "end": 38,
+                  "loc": {
+                    "start": {
+                      "line": 3,
+                      "column": 13,
+                      "index": 37
+                    },
+                    "end": {
+                      "line": 3,
+                      "column": 14,
+                      "index": 38
+                    },
+                    "identifierName": "b"
+                  },
+                  "name": "b"
+                }
+              }
+            }
+          ],
+          "directives": []
+        }
+      },
+      {
+        "type": "ExpressionStatement",
+        "start": 47,
+        "end": 57,
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 2,
+            "index": 47
+          },
+          "end": {
+            "line": 6,
+            "column": 12,
+            "index": 57
+          }
+        },
+        "expression": {
+          "type": "CallExpression",
+          "start": 47,
+          "end": 56,
+          "loc": {
+            "start": {
+              "line": 6,
+              "column": 2,
+              "index": 47
+            },
+            "end": {
+              "line": 6,
+              "column": 11,
+              "index": 56
+            }
+          },
+          "callee": {
+            "type": "Identifier",
+            "start": 47,
+            "end": 50,
+            "loc": {
+              "start": {
+                "line": 6,
+                "column": 2,
+                "index": 47
+              },
+              "end": {
+                "line": 6,
+                "column": 5,
+                "index": 50
+              },
+              "identifierName": "add"
+            },
+            "name": "add"
+          },
+          "arguments": [
+            {
+              "type": "NumericLiteral",
+              "start": 51,
+              "end": 52,
+              "loc": {
+                "start": {
+                  "line": 6,
+                  "column": 6,
+                  "index": 51
+                },
+                "end": {
+                  "line": 6,
+                  "column": 7,
+                  "index": 52
+                }
+              },
+              "extra": {
+                "rawValue": 1,
+                "raw": "1"
+              },
+              "value": 1
+            },
+            {
+              "type": "NumericLiteral",
+              "start": 54,
+              "end": 55,
+              "loc": {
+                "start": {
+                  "line": 6,
+                  "column": 9,
+                  "index": 54
+                },
+                "end": {
+                  "line": 6,
+                  "column": 10,
+                  "index": 55
+                }
+              },
+              "extra": {
+                "rawValue": 2,
+                "raw": "2"
+              },
+              "value": 2
+            }
+          ]
+        }
+      }
+    ],
+    "directives": []
+  },
+  "comments": []
+}
